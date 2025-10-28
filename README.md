@@ -26,6 +26,13 @@ Tellers log in with a dedicated ID and Password to access administrative and man
 * **Search Client:** Find a client's details using their Account Number, ID, or Phone Number.
 * **Display All Clients:** View the data for all registered accounts in the bank.
 
+##  Technologies Used
+
+| Technology | Description |
+| :--- | :--- |
+| **Python 3.x** | The main language used for the application logic. |
+| **Tkinter** | Python's standard library for building the Graphical User Interface (GUI). |
+| **OOP** | Used for code organization via structured classes (`Account`, `Teller`, `Bank`). |
 
 ##  How to Run the Application
 
@@ -39,5 +46,3 @@ Run the main Python file directly from your terminal:
 
 ```bash
 python [Your-Code-File-Name].py
-
-
